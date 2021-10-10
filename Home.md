@@ -15,3 +15,8 @@ Secrets are stored in: C:\Users\{User}\AppData\Roaming\Microsoft\UserSecrets
 ## Envoy Proxy
 
 https://www.envoyproxy.io
+
+`\Envoy> docker build -t envoygateway .`
+`\Envoy> docker run -p 9901:9901 -p 10000:10000 envoygateway`
+
+

@@ -18,6 +18,6 @@ https://www.envoyproxy.io
 
 `\Envoy> docker build -t envoygateway .`
 
-`\Envoy> docker run -p 9901:9901 -p 10000:10000 envoygateway`
+`\Envoy> docker run -p 9901:9901 -p 10000:10000 10001:10001 envoygateway`
 
 
